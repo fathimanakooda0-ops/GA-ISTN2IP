@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GA ISTN2IP", "GA ISTN2IP\GA ISTN2IP.csproj", "{8EDDF95E-8E03-4CB1-8680-30DB5E61D66B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8EDDF95E-8E03-4CB1-8680-30DB5E61D66B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EDDF95E-8E03-4CB1-8680-30DB5E61D66B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EDDF95E-8E03-4CB1-8680-30DB5E61D66B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EDDF95E-8E03-4CB1-8680-30DB5E61D66B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {37967EF1-AD12-4699-A653-1AD03C23A578}
+	EndGlobalSection
+EndGlobal
